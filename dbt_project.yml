@@ -32,5 +32,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 models:
   study:
     # Config indicated by + and applies to all files under models/example/
-    example:
+    staging:
+      +schema: STG
       +materialized: view
+
+    marts:
+      +schema: MART
+      +materialized: table
